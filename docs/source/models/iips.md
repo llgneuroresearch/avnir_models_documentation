@@ -1,5 +1,10 @@
 # IIPS (IPH-IVH-PHE Segmentation)
 
+<a href="https://hub.docker.com/r/avnirlab/iips">
+  <img src="https://img.shields.io/docker/pulls/avnirlab/iips" alt="Docker Pulls">
+</a>
+
+
 ```{image} /assets/iips_segmentation_example.gif
 :alt: Animated gif segmentation
 :align: center
